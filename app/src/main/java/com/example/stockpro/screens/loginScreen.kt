@@ -27,7 +27,7 @@ fun LoginScreen(navController: NavController) {
         horizontalAlignment   = Alignment.CenterHorizontally
     ) {
         Text(
-            text       = "Bienvenido a StockPro",
+            text       = "Bienvenido a StockPro App",
             fontSize   = 26.sp,
             fontWeight = FontWeight.Bold
         )
