@@ -68,7 +68,7 @@ fun ReporteScreen(
                 Text("Total de productos: $totalProductos", fontSize = 16.sp)
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    text  = "Productos con stock en cero: $sinStock",
+                    text  = "Producto con stock en cero: $sinStock",
                     fontSize   = 16.sp,
                     fontWeight = FontWeight.SemiBold,
                     color      = if (sinStock > 0) MaterialTheme.colorScheme.error
