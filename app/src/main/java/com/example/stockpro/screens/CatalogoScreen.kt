@@ -18,7 +18,7 @@ import com.example.stockpro.model.Producto
 import com.example.stockpro.viewmodel.StockViewModel
 
 @Composable
-fun CatalogoScreen(
+fun CatalogoproductosScreen(
     navController  : NavController,
     viewModel      : StockViewModel,
     nombreOperario : String
